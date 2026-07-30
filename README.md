@@ -1,4 +1,4 @@
-# InterSwitch - React Native Banking App
+# React Native Banking App
 
 A modern, secure banking application built with React Native, Expo, TypeScript, and Redux Toolkit. Features biometric authentication, swipeable account cards, animated drawer navigation, and mock API integration.
 
